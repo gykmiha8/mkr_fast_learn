@@ -1,0 +1,125 @@
+{
+  "user": {
+    "exp": 0,
+    "level": 1,
+    "streak": 0,
+    "inventory": [],
+    "theme": "default"
+  },
+  "stats": {
+    "totalTime": 0,
+    "monkTime": 0,
+    "heatmap": {}
+  },
+  "courses": [
+    {
+      "id": "course-1",
+      "title": "Mastering React 19",
+      "status": "in-progress",
+      "flow": [
+        {
+          "type": "task",
+          "id": "t1",
+          "title": "React Server Components Basics",
+          "materials": "RSC are a new way to build React apps. They run on the server and allow you to keep large dependencies on the server, reducing bundle size for the client.",
+          "aiPrompt": "Explain RSC in simple terms and its benefits over Client Components.",
+          "status": "incomplete",
+          "chatHistory": []
+        },
+        {
+          "type": "task",
+          "id": "t2",
+          "title": "The 'use' Hook",
+          "materials": "The 'use' hook is a versatile API for consuming promises and context. Unlike other hooks, it can be used inside loops and conditional statements.",
+          "aiPrompt": "How does the 'use' hook simplify data fetching?",
+          "status": "incomplete",
+          "chatHistory": []
+        },
+        {
+          "type": "test",
+          "id": "t4",
+          "title": "Modern React Knowledge Check",
+          "materials": "Complete this quiz to prove your mastery of React 19.",
+          "status": "incomplete",
+          "questions": [
+            {
+              "question": "Where do React Server Components (RSC) primarily execute?",
+              "options": ["On the Client", "On the Server", "In the Browser"],
+              "correct": 1
+            },
+            {
+              "question": "Which of the following is true about the 'use' hook?",
+              "options": ["It can only be used at the top level", "It can be used inside loops and conditions", "It replaces the useState hook entirely"],
+              "correct": 1
+            },
+            {
+              "question": "What is the main benefit of RSC?",
+              "options": ["Faster client-side animations", "Reduced client bundle size", "Easier CSS styling"],
+              "correct": 1
+            },
+            {
+              "question": "Can RSC use the 'useState' hook?",
+              "options": ["Yes", "No", "Only in production"],
+              "correct": 1
+            },
+            {
+              "question": "What is the return value of a Server Action?",
+              "options": ["A Promise", "A string only", "An HTML element"],
+              "correct": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course-2",
+      "title": "Advanced Tailwind CSS",
+      "status": "locked",
+      "flow": [
+        {
+          "type": "task",
+          "id": "at1",
+          "title": "Tailwind v4 Engine",
+          "materials": "The new engine is faster and CSS-first. It no longer requires a JS config file by default.",
+          "aiPrompt": "What is the primary difference in Tailwind v4?",
+          "status": "incomplete",
+          "chatHistory": []
+        },
+        {
+          "type": "test",
+          "id": "at3",
+          "title": "V4 Master Test",
+          "materials": "Prove your knowledge of the new Tailwind v4 engine.",
+          "status": "incomplete",
+          "questions": [
+            {
+              "question": "What file is typically NOT required in a default Tailwind v4 setup?",
+              "options": ["index.css", "tailwind.config.js", "package.json"],
+              "correct": 1
+            },
+            {
+              "question": "Which directive is used to import Tailwind in v4?",
+              "options": ["@tailwind base", "@import 'tailwindcss'", "@tailwind utilities"],
+              "correct": 1
+            },
+            {
+              "question": "Tailwind v4 is described as:",
+              "options": ["JS-first", "Rust-first", "CSS-first"],
+              "correct": 2
+            },
+            {
+              "question": "Does v4 support native container queries?",
+              "options": ["Yes, using @container", "No", "Only with a plugin"],
+              "correct": 0
+            },
+            {
+              "question": "Which engine powers Tailwind v4?",
+              "options": ["PostCSS only", "The Lightning CSS based engine", "Sass"],
+              "correct": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

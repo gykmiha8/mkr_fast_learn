@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight-bg: #0f172a;
+  --color-midnight-card: #1e293b;
+  --color-midnight-text: #f8fafc;
+  --color-midnight-border: #334155;
+}
+
+@layer base {
+  body.theme-midnight {
+    background-color: #0f172a !important;
+    color: #f8fafc !important;
+  }
+  
+  body.theme-midnight .bg-white {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+    color: #f8fafc !important;
+  }
+
+  body.theme-midnight .min-h-screen {
+    background-color: #020617 !important;
+  }
+
+  body.theme-midnight .bg-gray-50 { background-color: #020617 !important; }
+  body.theme-midnight .bg-gray-100 { background-color: #334155 !important; }
+  body.theme-midnight .border-gray-100,
+  body.theme-midnight .border-gray-200 { border-color: #334155 !important; }
+
+  body.theme-midnight .text-gray-900,
+  body.theme-midnight .text-gray-800,
+  body.theme-midnight .text-gray-700,
+  body.theme-midnight .text-gray-600,
+  body.theme-midnight .text-gray-500 { color: #cbd5e1 !important; }
+
+  /* Navbar specific for midnight */
+  body.theme-midnight nav {
+    background-color: #1e293b !important;
+    border-color: #334155 !important;
+  }
+
+  body.theme-e-ink {
+    background-color: #f4f4f4 !important;
+    filter: sepia(0.2) contrast(1.1);
+  }
+  
+  body.theme-e-ink .bg-blue-600, 
+  body.theme-e-ink .text-blue-600 {
+    filter: grayscale(1);
+    color: black !important;
+    border-color: black !important;
+  }
+}
